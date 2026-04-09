@@ -1,0 +1,134 @@
+body {
+    background-image: url('imagens/ceu');
+    background-repeat: no-repeat;
+    background-size: cover; /* Ajusta a imagem para cobrir a área */
+    background-position: center; /* Centraliza a imagem */
+    background-color: rgba(122, 168, 255, 0.199);
+    overflow-x: hidden;
+    width: 100%;
+    position: relative;
+}
+
+hr{
+    color: rgb(104, 66, 165);
+    height: 4px;
+}
+
+h1 {
+    text-align: center;
+    font-style: italic;
+    margin-top: 1%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+
+h4 {
+    color: rgb(1, 1, 158);
+    text-align: center;
+    font-style: italic;
+    margin-top: 1%;
+}
+
+p {
+    font-size: 125%;
+    text-align: justify;
+}
+
+i {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+img {
+    display: block;
+    /* Transforma a imagem em um bloco */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.img-estilizada {
+    width: 250px;
+    height: 80%;
+    /* Ou qualquer altura */
+    object-fit: cover;
+    /* se ajusta ao espaço definido*/
+    transition: transform .5s;
+    /* tempo definido pro efeito*/
+}
+
+
+.img-estilizada:hover {
+    -ms-transform: scale(1.8);
+    /*suavização*/
+    -webkit-transform: scale(1.5);
+    /* Safari 3-8 */
+    transform: scale(1.2);
+    /* tamanho do zoom */
+}
+
+
+.card-estilizado{
+     width: 250px;
+    height: 345px;
+}
+
+
+.carousel {
+    width: 100%;
+    overflow: hidden;
+    /* Garante que o conteúdo não ultrapasse a altura definida */
+}
+
+
+.carousel-item img {
+    width: 100%;
+    /* Garante preenchimento lateral */
+    height: 500px;
+    /* Sua altura definida */
+    object-fit: cover;
+}
+
+
+.texto-fixo {
+    color: rgb(224, 241, 255);
+    position: absolute;
+    /* Fixa o texto sobre as imagens */
+    width: 100%;
+    /* Ocupa toda a largura */
+    text-align: center;
+    /* Centraliza o texto */
+    z-index: 10;
+    /* Garante que o texto fique acima da imagem */
+    background-color: rgba(0, 0, 0, 0.274);
+    /* Fundo semi-transparente para leitura */
+
+}
+
+
+.modal {
+    /* display: block; */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.575);
+    /* Fundo preto transparente */
+    z-index: 1000;
+    /* Z-index do fundo */
+    display: flex;
+    justify-content: center;
+    /* Centraliza horizontalmente */
+    align-items: center;
+    /* Centraliza verticalmente */
+}
+
+.modal-content {
+    background-color: rgb(255, 255, 255);
+    margin: 15% auto;
+    padding: 5%;
+    width: 50%;
+    height: 40%;
+    border-radius: 5px;
+    border: 4px solid rgba(13, 4, 138, 0.89);
+    text-align: center;
+}
